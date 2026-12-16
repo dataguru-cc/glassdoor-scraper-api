@@ -70,39 +70,92 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "company": {
-    "employer_id": 0,
-    "name": "string",
-    "legal_name": "string",
-    "url": "https://example.com/...",
-    "website": "string",
-    "headquarters": "string",
-    "size": "string",
-    "industry": "string",
-    "sector": "string",
-    "description": "string",
-    "logo": "string"
+    "employer_id": 9079,
+    "name": "Google",
+    "legal_name": "Google Inc.",
+    "url": "https://www.glassdoor.com/Interview/Google-Interview-Questions-E9079.htm",
+    "website": "https://goo.gle/4ehVuXi",
+    "headquarters": "Mountain View, CA",
+    "size": "10000+ Employees",
+    "industry": "Internet & Web Services",
+    "sector": "Information Technology",
+    "description": "Since our founding in 1998, Google has grown by leaps and bounds. Starting from two computer science students in a university dorm room, we now have over a hundred thousand employees and over one hundred offices around the world. These Googlers build products that help create opportunities for everyone, whether down the street or across the globe. So whether you want to be a part of developing…",
+    "logo": "https://media.glassdoor.com/sql/9079/google-squarelogo-1441130773284.png"
   },
-  "interview_count": 0,
-  "question_count": 0,
-  "average_difficulty": 0.0,
-  "experience_counts": {},
-  "source_counts": {},
-  "newest_interview_date": "2026-01-01T12:00:00Z",
+  "interview_count": 26987,
+  "question_count": 26910,
+  "average_difficulty": 3.36,
+  "experience_counts": {
+    "positive": 16810,
+    "negative": 3282,
+    "neutral": 6251
+  },
+  "source_counts": {
+    "recruiter": 3473,
+    "other": 409,
+    "employee_referral": 3297,
+    "college": 1358,
+    "in_person": 273,
+    "applied_online": 8841,
+    "staffing_agency": 255
+  },
+  "newest_interview_date": "2026-12-15T05:19:09.163",
   "interviews": [
     {
-      "interview_id": "1234567890",
-      "job_title": "string",
-      "location": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "interview_date": "2026-01-01T12:00:00Z",
-      "experience": "string",
-      "difficulty": "string",
-      "outcome": "string",
-      "source": "string",
-      "duration_days": 0,
-      "process": "string",
+      "interview_id": "95234532",
+      "job_title": "Account Strategist",
+      "location": "Dublin, Dublin",
+      "date": "2025-02-21T15:14:55.05",
+      "interview_date": "2025-02-01T00:00:00",
+      "experience": "positive",
+      "difficulty": "very difficult",
+      "outcome": "no offer",
+      "source": "applied online",
+      "duration_days": 28,
+      "process": "$a6",
       "questions": [
-        "string"
+        "Imagine a situation where you didn’t meet your sales targets. What steps would you take to improve and succeed? (RRK)",
+        "Imagine you have a client who’s experimenting with a new social media platform, and they’ve shifted 10% from Google Ads to that Social Media. How would you react and tackle this situation? Follow-up: What if those 10% are because the new platform gives better ROI? (RRK)",
+        "What was the most ambitious campaign you developed in your past experience, what was its outcome and did it have any incremental investment? (RRK)",
+        "You may be pulled into different directions with projects and different timelines. How do you navigate them and how do you prioritize taking into account things that can change at the last minute? (Googleyness)",
+        "Imagine your boss assigns a project with a 1 month deadline, and at the last week they make you hand it to a colleague. How do you react and how do you manage it? (Googleyness)"
+      ],
+      "helpful_count": 87,
+      "featured": false
+    },
+    {
+      "interview_id": "106264056",
+      "job_title": "Software Engineer",
+      "location": "San Jose, CA",
+      "date": "2026-11-09T23:12:30.713",
+      "interview_date": "2026-10-01T00:00:00",
+      "experience": "positive",
+      "difficulty": "average",
+      "outcome": "no offer",
+      "source": "employee referral",
+      "duration_days": 14,
+      "process": "Two virtual coding interviews, 45 minutes each. The first interviewer skipped the introduction, went straight into the question, and was very relaxed and friendly, so it felt more like a conversation. The second interviewer was more formal and professional. He asked for my introduction, then went deep on my background and projects, including what inspired each one and what real-world use cases it…",
+      "questions": [
+        "Given a parsed chat log where each message has a username and a word count, return the top N users with the highest total word count, in descending order.",
+        "Given a graph as an adjacency list that represents a single ring, return all the nodes in the order they appear on the ring, starting from any node and going in either direction."
+      ],
+      "helpful_count": 0,
+      "featured": false
+    },
+    {
+      "interview_id": "106521234",
+      "job_title": "Technical Program Manager",
+      "location": "United States",
+      "date": "2026-12-04T00:02:18.643",
+      "interview_date": null,
+      "experience": "neutral",
+      "difficulty": "difficult",
+      "outcome": "no offer",
+      "source": "employee referral",
+      "duration_days": 30,
+      "process": "The process started with an initial HR screening, followed by a technical judgment interview. After that, I was invited to four additional interviews covering different competencies. The questions included behavioral and hypothetical problem-solving scenarios",
+      "questions": [
+        "background and pervious project related to your resume."
       ],
       "helpful_count": 0,
       "featured": false
@@ -151,81 +204,185 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "company": {
-    "employer_id": 0,
-    "name": "string",
-    "legal_name": "string",
-    "url": "https://example.com/...",
-    "website": "string",
-    "headquarters": "string",
-    "size": "string",
-    "industry": "string",
-    "sector": "string",
-    "description": "string",
-    "logo": "string"
+    "employer_id": 9079,
+    "name": "Google",
+    "legal_name": "Google Inc.",
+    "url": "https://www.glassdoor.com/Reviews/Google-Reviews-E9079.htm",
+    "website": "https://goo.gle/4ehVuXi",
+    "headquarters": "Mountain View, CA",
+    "size": "10000+ Employees",
+    "industry": "Internet & Web Services",
+    "sector": "Information Technology",
+    "description": "Since our founding in 1998, Google has grown by leaps and bounds. Starting from two computer science students in a university dorm room, we now have over a hundred thousand employees and over one hundred offices around the world. These Googlers build products that help create opportunities for everyone, whether down the street or across the globe. So whether you want to be a part of developing…",
+    "logo": "https://media.glassdoor.com/sql/9079/google-squarelogo-1441130773284.png"
   },
-  "review_count": 0,
-  "all_review_count": 0,
-  "rated_review_count": 0,
+  "review_count": 51423,
+  "all_review_count": 74399,
+  "rated_review_count": 55331,
   "ratings": {
-    "overall": 0.0,
-    "career_opportunities": 0.0,
-    "compensation_and_benefits": 0.0,
-    "culture_and_values": 0.0,
-    "diversity_and_inclusion": 0.0,
-    "senior_management": 0.0,
-    "work_life_balance": 0.0,
-    "recommend_to_friend": 0.0,
-    "ceo_approval": 0.0,
-    "positive_business_outlook": 0.0
+    "overall": 4.3,
+    "career_opportunities": 4.2,
+    "compensation_and_benefits": 4.5,
+    "culture_and_values": 4.2,
+    "diversity_and_inclusion": 4.3,
+    "senior_management": 3.8,
+    "work_life_balance": 4.2,
+    "recommend_to_friend": 0.87,
+    "ceo_approval": 0.83,
+    "positive_business_outlook": 0.82
   },
   "rating_distribution": {
-    "overall": {},
-    "career_opportunities": {},
-    "compensation_and_benefits": {},
-    "culture_and_values": {},
-    "diversity_and_inclusion": {},
-    "senior_management": {},
-    "work_life_balance": {},
+    "overall": {
+      "1": 455,
+      "2": 500,
+      "3": 2080,
+      "4": 5764,
+      "5": 10510
+    },
+    "career_opportunities": {
+      "1": 412,
+      "2": 593,
+      "3": 1678,
+      "4": 2801,
+      "5": 5240
+    },
+    "compensation_and_benefits": {
+      "1": 202,
+      "2": 191,
+      "3": 873,
+      "4": 2603,
+      "5": 6626
+    },
+    "culture_and_values": {
+      "1": 464,
+      "2": 523,
+      "3": 1411,
+      "4": 2529,
+      "5": 5449
+    },
+    "diversity_and_inclusion": {
+      "1": 379,
+      "2": 389,
+      "3": 1115,
+      "4": 2330,
+      "5": 6036
+    },
+    "senior_management": {
+      "1": 837,
+      "2": 857,
+      "3": 1874,
+      "4": 2578,
+      "5": 4083
+    },
+    "work_life_balance": {
+      "1": 416,
+      "2": 533,
+      "3": 1499,
+      "4": 2514,
+      "5": 5314
+    },
     "recommend_to_friend": {
-      "recommend": 0,
-      "would_not_recommend": 0
+      "recommend": 7025,
+      "would_not_recommend": 1233
     }
   },
   "ceo": {
-    "name": "string",
-    "title": "string",
-    "photo": "string"
+    "name": "Sundar Pichai",
+    "title": "CEO",
+    "photo": "https://media.glassdoor.com/people/sql/9079/google-sundar-pichai.png"
   },
-  "reviews_last_7_days": 0,
-  "reviews_last_30_days": 0,
+  "reviews_last_7_days": 38,
+  "reviews_last_30_days": 171,
   "reviews": [
     {
-      "review_id": "1234567890",
-      "title": "string",
-      "rating": 0.0,
-      "date": "2026-01-01T12:00:00Z",
-      "job_title": "string",
-      "location": "string",
-      "is_current_employee": false,
-      "employment_status": "string",
+      "review_id": "105562541",
+      "title": "Great perks, but not as progressive as you think.",
+      "rating": 3,
+      "date": "2026-09-12T23:21:41.450",
+      "job_title": "Account Strategist",
+      "location": null,
+      "is_current_employee": true,
+      "employment_status": "regular",
       "years_employed": 0,
-      "pros": "string",
-      "cons": "string",
-      "advice_to_management": "string",
-      "ratings": {},
-      "recommends": "string",
-      "ceo_approval": "string",
-      "business_outlook": "string",
+      "pros": "food, amenities, large networking opportunities, strong resume builder. Nice offices. Employees are willing to help and share knowledge.",
+      "cons": "Sales at Google is a highly gamified, strictly metrics driven role focused on checking off boxes, and toxic middle managers will frequently remind you of that . It is jarring how retrogressive the method for tracking productivity is at company that strives to be forward thinking. There is little room for original thinking, creativity, or unique perspectives in this role. The goals are not…",
+      "advice_to_management": "Do you ever ask yourselves why it is this difficult to sell a good product? (which Google is.) I've had an easier time selling inferior products at other companies, simply because clients liked us more.\n\nI find it hard to believe upper management isn't aware of the reputation Google Strategists have to clients and agencies. Their suspicion of strategists is a result of contradictory goals that…",
+      "ratings": {
+        "overall": 3,
+        "career_opportunities": 5,
+        "compensation_and_benefits": 3,
+        "culture_and_values": 3,
+        "diversity_and_inclusion": 4,
+        "senior_management": 2,
+        "work_life_balance": 3
+      },
+      "recommends": "negative",
+      "ceo_approval": "no opinion",
+      "business_outlook": "positive",
+      "helpful_count": 8,
+      "not_helpful_count": 0,
+      "featured": false,
+      "employer_responses": []
+    },
+    {
+      "review_id": "105903018",
+      "title": "Free lunch and autonomy can't offset toxic environment",
+      "rating": 2,
+      "date": "2026-10-08T17:50:26.770",
+      "job_title": "Customer Engineer II",
+      "location": "Chicago, IL",
+      "is_current_employee": true,
+      "employment_status": "regular",
+      "years_employed": 2,
+      "pros": "Enjoy a complimentary lunch while you're in the office. Experience self-service autonomy and a diverse range of things to work on. Connect with key customers and attend high-level executive meetings.",
+      "cons": "Coin-operated, short-sighted, extremely chatoic, lacking a unified vision, with zero onboarding, zero work-life balance and unrealistic expectations, poor compensation, poor opportunity for advancement, and bureaucratic. Borderline toxic.",
+      "advice_to_management": "Senior leadership prioritizes immediate sales over all else. Customer success is only tangental to signing a big contract to make the boat payment. The entire organization is obsessed with OKRs and lacks interest in team and career development. If objectives don't align with another team, there's no resolution path, no escalations, and absolutely no long-term plan.",
+      "ratings": {
+        "overall": 2,
+        "career_opportunities": 1,
+        "compensation_and_benefits": 1,
+        "culture_and_values": 1,
+        "diversity_and_inclusion": 3,
+        "senior_management": 2,
+        "work_life_balance": 1
+      },
+      "recommends": "negative",
+      "ceo_approval": null,
+      "business_outlook": "neutral",
+      "helpful_count": 5,
+      "not_helpful_count": 0,
+      "featured": false,
+      "employer_responses": []
+    },
+    {
+      "review_id": "106365153",
+      "title": "Great compensation and benefits, but team dynamics vary",
+      "rating": 4,
+      "date": "2026-11-18T10:26:30.067",
+      "job_title": "Software Engineer",
+      "location": "Mountain View, CA",
+      "is_current_employee": true,
+      "employment_status": "regular",
+      "years_employed": 0,
+      "pros": "Competitive compensation, excellent benefits, and strong brand recognition.\n\nOpportunity to work alongside incredibly talented and intelligent people.\n\nAccess to world-class technology, infrastructure, and internal resources.\n\nExposure to large-scale, technically challenging projects.\n\nStrong career opportunities and professional networking potential.",
+      "cons": "Your experience is heavily dependent on your team and manager.\n\nMentorship and onboarding can be inadequate, especially for early-career engineers.\n\nPerformance expectations are not always accompanied by adequate guidance or support.\n\nInternal politics and team dynamics can negatively impact career growth.\n\nManagement can be quick to criticize performance without addressing the underlying factors…",
+      "advice_to_management": "Invest more time in developing employees rather than simply evaluating them. Managers should be held accountable for the quality of mentorship, onboarding, task allocation, and professional development they provide.\n\nCreate an environment where employees feel comfortable asking questions and making mistakes without fearing negative repercussions. Performance management should prioritize…",
+      "ratings": {
+        "overall": 4,
+        "career_opportunities": 4,
+        "compensation_and_benefits": 4,
+        "culture_and_values": 4,
+        "diversity_and_inclusion": 4,
+        "senior_management": 5,
+        "work_life_balance": 5
+      },
+      "recommends": "positive",
+      "ceo_approval": "approve",
+      "business_outlook": "positive",
       "helpful_count": 0,
       "not_helpful_count": 0,
       "featured": false,
-      "employer_responses": [
-        {
-          "response": "string",
-          "date": "2026-01-01T12:00:00Z",
-          "responder": "string"
-        }
-      ]
+      "employer_responses": []
     }
   ],
   "_metadata": {
@@ -271,45 +428,91 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "company": {
-    "employer_id": 0,
-    "name": "string",
-    "legal_name": "string",
-    "url": "https://example.com/...",
-    "website": "string",
-    "headquarters": "string",
-    "size": "string",
-    "industry": "string",
-    "sector": "string",
-    "description": "string",
-    "logo": "string"
+    "employer_id": 9079,
+    "name": "Google",
+    "legal_name": "Google Inc.",
+    "url": "https://www.glassdoor.com/Salary/Google-Salaries-E9079.htm",
+    "website": "https://goo.gle/4ehVuXi",
+    "headquarters": "Mountain View, CA",
+    "size": "10000+ Employees",
+    "industry": "Internet & Web Services",
+    "sector": "Information Technology",
+    "description": "Since our founding in 1998, Google has grown by leaps and bounds. Starting from two computer science students in a university dorm room, we now have over a hundred thousand employees and over one hundred offices around the world. These Googlers build products that help create opportunities for everyone, whether down the street or across the globe. So whether you want to be a part of developing…",
+    "logo": "https://media.glassdoor.com/sql/9079/google-squarelogo-1441130773284.png"
   },
-  "location": "string",
-  "pay_period": "string",
-  "salary_count": 0,
-  "job_title_count": 0,
+  "location": "United States",
+  "pay_period": "annual",
+  "salary_count": 197635,
+  "job_title_count": 9453,
   "salaries": [
     {
-      "job_title": "string",
-      "job_title_id": 0,
-      "salary_count": 0,
+      "job_title": "Software Engineer",
+      "job_title_id": 4279,
+      "salary_count": 51672,
       "currency": "USD",
       "base_pay": {
-        "p10": 0.0,
-        "p25": 0.0,
-        "p50": 0.0,
-        "p75": 0.0,
-        "p90": 0.0
+        "p10": 144297.03,
+        "p25": 158855.54,
+        "p50": 176776.22,
+        "p75": 196718.56,
+        "p90": 216566.01
       },
       "total_pay": {
-        "p10": 0.0,
-        "p25": 0.0,
-        "p50": 0.0,
-        "p75": 0.0,
-        "p90": 0.0
+        "p10": 208646.9,
+        "p25": 242066.58,
+        "p50": 287724.28,
+        "p75": 351875.19,
+        "p90": 419600.96
       },
-      "median_base_pay": 0.0,
-      "median_total_pay": 0.0,
-      "most_recent": "string"
+      "median_base_pay": 176776.22,
+      "median_total_pay": 287724.28,
+      "most_recent": "2026-12-10T17:31:48.447"
+    },
+    {
+      "job_title": "Senior Software Engineer",
+      "job_title_id": 17959,
+      "salary_count": 3899,
+      "currency": "USD",
+      "base_pay": {
+        "p10": 183147.29,
+        "p25": 201267.74,
+        "p50": 223531.11,
+        "p75": 248257.16,
+        "p90": 272819.54
+      },
+      "total_pay": {
+        "p10": 294007.56,
+        "p25": 344621.54,
+        "p50": 414669.51,
+        "p75": 515850.92,
+        "p90": 622602.81
+      },
+      "median_base_pay": 223531.11,
+      "median_total_pay": 414669.51,
+      "most_recent": "2026-12-09T05:57:15.610"
+    },
+    {
+      "job_title": "Program Manager",
+      "job_title_id": 61502,
+      "salary_count": 2545,
+      "currency": "USD",
+      "base_pay": {
+        "p10": 137272.75,
+        "p25": 154437.26,
+        "p50": 176056.47,
+        "p75": 200702.08,
+        "p90": 225797.76
+      },
+      "total_pay": {
+        "p10": 198328.02,
+        "p25": 233388.04,
+        "p50": 281324.18,
+        "p75": 348076.87,
+        "p90": 418437.67
+      },
+      "median_base_pay": 176056.47,
+      "median_total_pay": 281324.18,
+      "most_recent": "2026-12-07T15:34:11.933"
     }
   ],
   "_metadata": {
