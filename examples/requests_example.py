@@ -1,9 +1,9 @@
 """Glassdoor scraper API: requests example.
 
 Runs DataGuru's Glassdoor APIs and prints the JSON they return:
-  - Glassdoor Company Interviews: $0.0022 per successful request ($2.20 per 1,000)
-  - Glassdoor Company Reviews: $0.0022 per successful request ($2.20 per 1,000)
-  - Glassdoor Company Salaries: $0.0022 per successful request ($2.20 per 1,000)
+  - Glassdoor Company Interviews: $0.0045 per successful request ($4.50 per 1,000)
+  - Glassdoor Company Reviews: $0.0031 per successful request ($3.10 per 1,000)
+  - Glassdoor Company Salaries: $0.0038 per successful request ($3.80 per 1,000)
 
 Setup:
     pip install -r requirements.txt

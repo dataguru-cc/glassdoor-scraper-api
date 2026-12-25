@@ -2,15 +2,15 @@
 
 Scrape Glassdoor with a JSON API. This repo has working Python examples for DataGuru's Glassdoor scraper APIs: Glassdoor Company Interviews, Glassdoor Company Reviews and Glassdoor Company Salaries.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0031 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Glassdoor APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Glassdoor Company Interviews](#glassdoor-company-interviews) | Get a company's Glassdoor interview insights from its Glassdoor URL, including average difficulty, experience and source breakdowns, interview counts, company profile and recent interview reports. | $0.0022 | [https://dataguru.cc/apis/glassdoor-company-interviews/](https://dataguru.cc/apis/glassdoor-company-interviews/) |
-| [Glassdoor Company Reviews](#glassdoor-company-reviews) | Get a company's Glassdoor employee ratings from its Glassdoor URL, including overall and category ratings, rating distributions, CEO approval, review counts, company profile and featured employee reviews with pros and cons. | $0.0022 | [https://dataguru.cc/apis/glassdoor-company-reviews/](https://dataguru.cc/apis/glassdoor-company-reviews/) |
-| [Glassdoor Company Salaries](#glassdoor-company-salaries) | Get a company's Glassdoor salary report from its Glassdoor URL, with base and total pay percentiles for its most-reported job titles, salary counts and company profile. | $0.0022 | [https://dataguru.cc/apis/glassdoor-company-salaries/](https://dataguru.cc/apis/glassdoor-company-salaries/) |
+| [Glassdoor Company Interviews](#glassdoor-company-interviews) | Get a company's Glassdoor interview insights from its Glassdoor URL, including average difficulty, experience and source breakdowns, interview counts, company profile and recent interview reports. | $0.0045 | [https://dataguru.cc/apis/glassdoor-company-interviews/](https://dataguru.cc/apis/glassdoor-company-interviews/) |
+| [Glassdoor Company Reviews](#glassdoor-company-reviews) | Get a company's Glassdoor employee ratings from its Glassdoor URL, including overall and category ratings, rating distributions, CEO approval, review counts, company profile and featured employee reviews with pros and cons. | $0.0031 | [https://dataguru.cc/apis/glassdoor-company-reviews/](https://dataguru.cc/apis/glassdoor-company-reviews/) |
+| [Glassdoor Company Salaries](#glassdoor-company-salaries) | Get a company's Glassdoor salary report from its Glassdoor URL, with base and total pay percentiles for its most-reported job titles, salary counts and company profile. | $0.0038 | [https://dataguru.cc/apis/glassdoor-company-salaries/](https://dataguru.cc/apis/glassdoor-company-salaries/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a company's Glassdoor interview insights from its Glassdoor URL, including average difficulty, experience and source breakdowns, interview counts, company profile and recent interview reports.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/interviews`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0045 per successful request ($4.50 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/glassdoor-company-interviews/
 - Documentation: https://dataguru.cc/documentation/glassdoor-company-interviews/
@@ -179,7 +179,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get a company's Glassdoor employee ratings from its Glassdoor URL, including overall and category ratings, rating distributions, CEO approval, review counts, company profile and featured employee reviews with pros and cons.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/reviews`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/glassdoor-company-reviews/
 - Documentation: https://dataguru.cc/documentation/glassdoor-company-reviews/
@@ -403,7 +403,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get a company's Glassdoor salary report from its Glassdoor URL, with base and total pay percentiles for its most-reported job titles, salary counts and company profile.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/salaries`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0038 per successful request ($3.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/glassdoor-company-salaries/
 - Documentation: https://dataguru.cc/documentation/glassdoor-company-salaries/
