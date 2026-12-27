@@ -46,7 +46,7 @@ Get a company's Glassdoor interview insights from its Glassdoor URL, including a
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/interviews`
 - Price: $0.0045 per successful request ($4.50 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/glassdoor-company-interviews/
 - Documentation: https://dataguru.cc/documentation/glassdoor-company-interviews/
 
@@ -180,7 +180,7 @@ Get a company's Glassdoor employee ratings from its Glassdoor URL, including ove
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/reviews`
 - Price: $0.0031 per successful request ($3.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/glassdoor-company-reviews/
 - Documentation: https://dataguru.cc/documentation/glassdoor-company-reviews/
 
@@ -404,7 +404,7 @@ Get a company's Glassdoor salary report from its Glassdoor URL, with base and to
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/salaries`
 - Price: $0.0038 per successful request ($3.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/glassdoor-company-salaries/
 - Documentation: https://dataguru.cc/documentation/glassdoor-company-salaries/
 
